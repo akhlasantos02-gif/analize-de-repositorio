@@ -3,9 +3,9 @@
 > Projeto demonstrativo com **dados fictícios**, criado para praticar análise exploratória de dados em Python. Os resultados não representam uma loja real.
 
 ## Equipe
-- Integrante 1: [preencher]
-- Integrante 2: [preencher]
-- Integrante 3: [preencher]
+- Integrante:AKHLA DOS SANTOS CARVALHO
+- Integrante:MARIA RITA CRUZ GONÇALVES
+
 
 ## Objetivo
 Analisar as vendas de uma loja de açaí para identificar preferências dos clientes, períodos de maior faturamento e possíveis diferenças no valor gasto por clientes que compram acompanhamentos.
